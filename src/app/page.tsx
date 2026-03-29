@@ -62,19 +62,19 @@ export default function LandingPage() {
           imageAlt: "Product 1",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-minimalist-product-display-for-a-premi-1774821726309-4a70df70.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-minimalist-product-display-for-a-premi-1774821726309-4a70df70.png?_wi=1",
           imageAlt: "Product 2",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/an-abstract-product-display-dark-aesthet-1774821727586-b8fca55d.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/an-abstract-product-display-dark-aesthet-1774821727586-b8fca55d.png?_wi=1",
           imageAlt: "Product 3",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-high-end-product-display-macro-photogr-1774821725943-3c724091.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-high-end-product-display-macro-photogr-1774821725943-3c724091.png?_wi=1",
           imageAlt: "Product 4",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-conceptual-product-shot-dark-mode-high-1774821726266-75fb0cef.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-conceptual-product-shot-dark-mode-high-1774821726266-75fb0cef.png?_wi=1",
           imageAlt: "Product 5",
         },
       ]}
@@ -84,19 +84,19 @@ export default function LandingPage() {
           imageAlt: "Product 6",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-conceptual-product-shot-dark-mode-high-1774821726266-75fb0cef.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-conceptual-product-shot-dark-mode-high-1774821726266-75fb0cef.png?_wi=2",
           imageAlt: "Product 5",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-high-end-product-display-macro-photogr-1774821725943-3c724091.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-high-end-product-display-macro-photogr-1774821725943-3c724091.png?_wi=2",
           imageAlt: "Product 4",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/an-abstract-product-display-dark-aesthet-1774821727586-b8fca55d.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/an-abstract-product-display-dark-aesthet-1774821727586-b8fca55d.png?_wi=2",
           imageAlt: "Product 3",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-minimalist-product-display-for-a-premi-1774821726309-4a70df70.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-minimalist-product-display-for-a-premi-1774821726309-4a70df70.png?_wi=2",
           imageAlt: "Product 2",
         },
       ]}
@@ -214,7 +214,7 @@ export default function LandingPage() {
           description: "Reliable delivery, every time.",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-professional-team-working-on-a-product-1774821726229-71d474b0.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-professional-team-working-on-a-product-1774821726229-71d474b0.png?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -231,7 +231,7 @@ export default function LandingPage() {
           handle: "@sarah",
           testimonial: "Incredible products! The quality exceeds expectations.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-professional-portrait-of-a-customer-1774821725382-74155b80.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-professional-portrait-of-a-customer-1774821725382-74155b80.png?_wi=1",
         },
         {
           id: "t2",
@@ -263,7 +263,7 @@ export default function LandingPage() {
           handle: "@sam",
           testimonial: "Exquisite quality and elegant design.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-professional-portrait-of-a-customer-1774821725382-74155b80.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-professional-portrait-of-a-customer-1774821725382-74155b80.png?_wi=2",
         },
       ]}
       showRating={true}
@@ -297,7 +297,7 @@ export default function LandingPage() {
         rows: 4,
       }}
       mediaAnimation="slide-up"
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-professional-team-working-on-a-product-1774821726229-71d474b0.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bdb2lu9scfuhAaYHA4b7IGidYM/a-professional-team-working-on-a-product-1774821726229-71d474b0.png?_wi=2"
     />
   </div>
 
